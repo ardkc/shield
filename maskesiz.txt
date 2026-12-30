@@ -1,4 +1,0 @@
-﻿[ERROR] <IP_1> sunucusuna bağlanılamadı (local debug: 127.0.0.1)
-Authorization: Bearer <AUTH_1>
-Kullanıcı: <EMAIL_1>
-Tekrar denendi: <IP_1>

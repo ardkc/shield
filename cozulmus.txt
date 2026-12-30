@@ -1,4 +1,0 @@
-﻿[ERROR] 185.42.19.88 sunucusuna bağlanılamadı (local debug: 127.0.0.1)
-Authorization: Bearer sk-proj-98a7sd98f7asd98f7asd98f7
-Kullanıcı: admin@sirket.com
-Tekrar denendi: 185.42.19.88
