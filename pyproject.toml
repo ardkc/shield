@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shield-context-firewall"
+version = "0.2.0"
+description = "Local, deterministic, reversible context-leak firewall for AI prompts."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+shield = "shield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shield*"]

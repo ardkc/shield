@@ -1,0 +1,19 @@
+# Local secret mapping files (never commit!)
+.shield_map.json
+*.shield_map.json
+.shield/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & editor files
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
